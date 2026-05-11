@@ -1,0 +1,10 @@
+node_modules
+dist
+.lancedb
+.git
+.gitignore
+*.md
+.env
+.eslintrc.json
+.prettierrc
+nodemon.json

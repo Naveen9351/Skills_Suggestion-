@@ -1,0 +1,21 @@
+# Render deployment — https://render.com
+# Create a new Web Service and connect your repo.
+
+services:
+  - type: web
+    name: skill-intelligence-engine
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install && npm run build && npm run build:embeddings
+    startCommand: node dist/app.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3500
+      - key: VECTOR_DB_PATH
+        value: ./.lancedb
+      - key: EMBEDDING_MODEL
+        value: Xenova/all-MiniLM-L6-v2

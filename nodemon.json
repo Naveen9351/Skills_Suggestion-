@@ -1,0 +1,10 @@
+{
+  "watch": ["src"],
+  "ext": ".ts,.js",
+  "ignore": [
+    "src/data/*.json",
+    "src/public/*",
+    "node_modules"
+  ],
+  "exec": "ts-node src/app.ts"
+}

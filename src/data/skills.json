@@ -1,0 +1,2066 @@
+[
+  {
+    "name": "JavaScript",
+    "category": "language",
+    "aliases": [
+      "js",
+      "javascript",
+      "ecmascript",
+      "es6",
+      "es2015"
+    ],
+    "relatedSkills": [
+      "TypeScript",
+      "Node.js",
+      "React.js",
+      "Vue.js",
+      "Angular",
+      "HTML",
+      "CSS"
+    ],
+    "description": "High-level, interpreted programming language that is one of the core technologies of the World Wide Web",
+    "logo": "https://cdn.simpleicons.org/javascript",
+    "ecosystem": "JavaScript",
+    "childSkills": [
+      "TypeScript",
+      "Node.js",
+      "React.js",
+      "Vue.js",
+      "Angular"
+    ],
+    "trending": true,
+    "difficulty": "beginner",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Web Developer"
+    ]
+  },
+  {
+    "name": "TypeScript",
+    "category": "language",
+    "aliases": [
+      "ts",
+      "typescript"
+    ],
+    "relatedSkills": [
+      "JavaScript",
+      "Node.js",
+      "React.js",
+      "Angular",
+      "Next.js"
+    ],
+    "description": "Strongly typed superset of JavaScript that compiles to plain JavaScript",
+    "logo": "https://cdn.simpleicons.org/typescript",
+    "ecosystem": "JavaScript",
+    "parentSkill": "JavaScript",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Backend Developer"
+    ]
+  },
+  {
+    "name": "Python",
+    "category": "language",
+    "aliases": [
+      "python3",
+      "py",
+      "python"
+    ],
+    "relatedSkills": [
+      "Django",
+      "Flask",
+      "FastAPI",
+      "NumPy",
+      "Pandas",
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "description": "Versatile high-level programming language emphasizing code readability and simplicity",
+    "logo": "https://cdn.simpleicons.org/python",
+    "ecosystem": "Python",
+    "childSkills": [
+      "Django",
+      "Flask",
+      "FastAPI",
+      "NumPy",
+      "Pandas"
+    ],
+    "trending": true,
+    "difficulty": "beginner",
+    "roles": [
+      "Backend Developer",
+      "Data Scientist",
+      "ML Engineer",
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "name": "Java",
+    "category": "language",
+    "aliases": [
+      "java",
+      "jdk",
+      "jre",
+      "j2ee"
+    ],
+    "relatedSkills": [
+      "Spring Boot",
+      "Kotlin",
+      "Maven",
+      "Gradle",
+      "Hibernate"
+    ],
+    "description": "Class-based, object-oriented programming language designed for portability across platforms",
+    "logo": "https://cdn.simpleicons.org/openjdk",
+    "ecosystem": "Java",
+    "childSkills": [
+      "Spring Boot",
+      "Kotlin"
+    ],
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Android Developer",
+      "Enterprise Developer"
+    ]
+  },
+  {
+    "name": "React.js",
+    "category": "frontend",
+    "aliases": [
+      "react",
+      "reactjs",
+      "react.js"
+    ],
+    "relatedSkills": [
+      "JavaScript",
+      "TypeScript",
+      "Redux",
+      "Next.js",
+      "React Native",
+      "HTML",
+      "CSS"
+    ],
+    "description": "Declarative, component-based JavaScript library for building user interfaces",
+    "logo": "https://cdn.simpleicons.org/react",
+    "ecosystem": "JavaScript",
+    "parentSkill": "JavaScript",
+    "childSkills": [
+      "Next.js",
+      "React Native",
+      "Redux"
+    ],
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "UI Developer"
+    ]
+  },
+  {
+    "name": "Vue.js",
+    "category": "frontend",
+    "aliases": [
+      "vue",
+      "vuejs",
+      "vue3"
+    ],
+    "relatedSkills": [
+      "JavaScript",
+      "TypeScript",
+      "Nuxt.js",
+      "Vuex",
+      "Pinia"
+    ],
+    "description": "Progressive JavaScript framework for building user interfaces and single-page applications",
+    "logo": "https://cdn.simpleicons.org/vuedotjs",
+    "ecosystem": "JavaScript",
+    "parentSkill": "JavaScript",
+    "childSkills": [
+      "Nuxt.js"
+    ],
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Angular",
+    "category": "frontend",
+    "aliases": [
+      "angular",
+      "ng",
+      "angular2"
+    ],
+    "relatedSkills": [
+      "TypeScript",
+      "JavaScript",
+      "RxJS",
+      "NgRx",
+      "Node.js"
+    ],
+    "description": "Platform for building mobile and desktop web applications using TypeScript/HTML",
+    "logo": "https://cdn.simpleicons.org/angular",
+    "ecosystem": "JavaScript",
+    "parentSkill": "TypeScript",
+    "trending": false,
+    "difficulty": "advanced",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer",
+      "Enterprise Developer"
+    ]
+  },
+  {
+    "name": "Node.js",
+    "category": "backend",
+    "aliases": [
+      "node",
+      "nodejs",
+      "node.js"
+    ],
+    "relatedSkills": [
+      "JavaScript",
+      "TypeScript",
+      "Express.js",
+      "NestJS",
+      "MongoDB",
+      "NPM"
+    ],
+    "description": "JavaScript runtime built on Chrome's V8 engine for server-side development",
+    "logo": "https://cdn.simpleicons.org/nodedotjs",
+    "ecosystem": "JavaScript",
+    "parentSkill": "JavaScript",
+    "childSkills": [
+      "Express.js",
+      "NestJS"
+    ],
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "name": "Express.js",
+    "category": "backend",
+    "aliases": [
+      "express",
+      "expressjs"
+    ],
+    "relatedSkills": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript",
+      "MongoDB",
+      "REST API"
+    ],
+    "description": "Minimal and flexible Node.js web application framework for building APIs",
+    "logo": "https://cdn.simpleicons.org/express",
+    "ecosystem": "JavaScript",
+    "parentSkill": "Node.js",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Next.js",
+    "category": "frontend",
+    "aliases": [
+      "nextjs",
+      "next"
+    ],
+    "relatedSkills": [
+      "React.js",
+      "TypeScript",
+      "JavaScript",
+      "Vercel",
+      "Node.js"
+    ],
+    "description": "React framework for production with server-side rendering and static site generation",
+    "logo": "https://cdn.simpleicons.org/nextdotjs",
+    "ecosystem": "JavaScript",
+    "parentSkill": "React.js",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Django",
+    "category": "backend",
+    "aliases": [
+      "django"
+    ],
+    "relatedSkills": [
+      "Python",
+      "PostgreSQL",
+      "REST API",
+      "Django REST Framework"
+    ],
+    "description": "High-level Python web framework encouraging rapid development and pragmatic design",
+    "logo": "https://cdn.simpleicons.org/django",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Flask",
+    "category": "backend",
+    "aliases": [
+      "flask"
+    ],
+    "relatedSkills": [
+      "Python",
+      "SQLAlchemy",
+      "REST API",
+      "Jinja2"
+    ],
+    "description": "Lightweight WSGI web application framework in Python",
+    "logo": "https://cdn.simpleicons.org/flask",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "FastAPI",
+    "category": "backend",
+    "aliases": [
+      "fastapi"
+    ],
+    "relatedSkills": [
+      "Python",
+      "Pydantic",
+      "Uvicorn",
+      "REST API",
+      "SQLAlchemy"
+    ],
+    "description": "Modern, fast web framework for building APIs with Python based on type hints",
+    "logo": "https://cdn.simpleicons.org/fastapi",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "ML Engineer"
+    ]
+  },
+  {
+    "name": "Spring Boot",
+    "category": "backend",
+    "aliases": [
+      "springboot",
+      "spring",
+      "spring-boot"
+    ],
+    "relatedSkills": [
+      "Java",
+      "Kotlin",
+      "Maven",
+      "Gradle",
+      "Hibernate",
+      "PostgreSQL"
+    ],
+    "description": "Framework for building production-ready Spring-based Java applications with minimal config",
+    "logo": "https://cdn.simpleicons.org/springboot",
+    "ecosystem": "Java",
+    "parentSkill": "Java",
+    "trending": false,
+    "difficulty": "advanced",
+    "roles": [
+      "Backend Developer",
+      "Enterprise Developer"
+    ]
+  },
+  {
+    "name": "Docker",
+    "category": "devops",
+    "aliases": [
+      "docker",
+      "containers",
+      "docker-compose"
+    ],
+    "relatedSkills": [
+      "Kubernetes",
+      "Linux",
+      "CI/CD",
+      "AWS",
+      "Nginx"
+    ],
+    "description": "Platform for developing, shipping, and running applications in containers",
+    "logo": "https://cdn.simpleicons.org/docker",
+    "ecosystem": "DevOps",
+    "childSkills": [
+      "Docker Compose"
+    ],
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "DevOps Engineer",
+      "SRE",
+      "Backend Developer",
+      "Platform Engineer"
+    ]
+  },
+  {
+    "name": "Kubernetes",
+    "category": "devops",
+    "aliases": [
+      "k8s",
+      "kubernetes",
+      "kube"
+    ],
+    "relatedSkills": [
+      "Docker",
+      "Helm",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Linux",
+      "Terraform"
+    ],
+    "description": "Open-source container orchestration system for automating deployment and scaling",
+    "logo": "https://cdn.simpleicons.org/kubernetes",
+    "ecosystem": "DevOps",
+    "trending": true,
+    "difficulty": "advanced",
+    "roles": [
+      "DevOps Engineer",
+      "SRE",
+      "Platform Engineer",
+      "Cloud Architect"
+    ]
+  },
+  {
+    "name": "AWS",
+    "category": "cloud",
+    "aliases": [
+      "aws",
+      "amazon web services",
+      "amazon-web-services"
+    ],
+    "relatedSkills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Linux",
+      "S3",
+      "Lambda",
+      "EC2"
+    ],
+    "description": "Comprehensive cloud computing platform by Amazon offering 200+ services",
+    "logo": "https://cdn.simpleicons.org/amazonaws",
+    "ecosystem": "Cloud",
+    "childSkills": [
+      "S3",
+      "Lambda",
+      "EC2",
+      "ECS"
+    ],
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Cloud Architect",
+      "DevOps Engineer",
+      "SRE",
+      "Backend Developer"
+    ]
+  },
+  {
+    "name": "MongoDB",
+    "category": "database",
+    "aliases": [
+      "mongo",
+      "mongodb",
+      "nosql"
+    ],
+    "relatedSkills": [
+      "Node.js",
+      "Express.js",
+      "Mongoose",
+      "Python",
+      "REST API"
+    ],
+    "description": "Document-oriented NoSQL database designed for scalability and developer agility",
+    "logo": "https://cdn.simpleicons.org/mongodb",
+    "ecosystem": "Database",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Database Administrator"
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "database",
+    "aliases": [
+      "postgres",
+      "postgresql",
+      "pg"
+    ],
+    "relatedSkills": [
+      "SQL",
+      "Django",
+      "Node.js",
+      "Spring Boot",
+      "Prisma"
+    ],
+    "description": "Powerful open-source relational database system with over 35 years of active development",
+    "logo": "https://cdn.simpleicons.org/postgresql",
+    "ecosystem": "Database",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Database Administrator",
+      "Data Engineer"
+    ]
+  },
+  {
+    "name": "Redis",
+    "category": "database",
+    "aliases": [
+      "redis"
+    ],
+    "relatedSkills": [
+      "Node.js",
+      "Python",
+      "Caching",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "description": "In-memory data structure store used as database, cache, and message broker",
+    "logo": "https://cdn.simpleicons.org/redis",
+    "ecosystem": "Database",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "name": "GraphQL",
+    "category": "backend",
+    "aliases": [
+      "graphql",
+      "gql"
+    ],
+    "relatedSkills": [
+      "React.js",
+      "Node.js",
+      "Apollo",
+      "TypeScript",
+      "REST API"
+    ],
+    "description": "Query language for APIs providing a complete description of data in your API",
+    "logo": "https://cdn.simpleicons.org/graphql",
+    "ecosystem": "API",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Full Stack Developer",
+      "Backend Developer"
+    ]
+  },
+  {
+    "name": "Git",
+    "category": "tools",
+    "aliases": [
+      "git",
+      "version control",
+      "vcs"
+    ],
+    "relatedSkills": [
+      "GitHub",
+      "GitLab",
+      "CI/CD",
+      "Linux"
+    ],
+    "description": "Distributed version control system for tracking changes in source code",
+    "logo": "https://cdn.simpleicons.org/git",
+    "ecosystem": "Tools",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Software Developer",
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "name": "GitHub",
+    "category": "tools",
+    "aliases": [
+      "github",
+      "gh"
+    ],
+    "relatedSkills": [
+      "Git",
+      "CI/CD",
+      "GitHub Actions",
+      "Open Source"
+    ],
+    "description": "Web-based platform for version control and collaboration using Git",
+    "logo": "https://cdn.simpleicons.org/github",
+    "ecosystem": "Tools",
+    "parentSkill": "Git",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Software Developer",
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "name": "Linux",
+    "category": "os",
+    "aliases": [
+      "linux",
+      "ubuntu",
+      "debian",
+      "centos",
+      "rhel"
+    ],
+    "relatedSkills": [
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Nginx"
+    ],
+    "description": "Open-source Unix-like operating system kernel used on servers worldwide",
+    "logo": "https://cdn.simpleicons.org/linux",
+    "ecosystem": "OS",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "DevOps Engineer",
+      "SRE",
+      "System Administrator",
+      "Backend Developer"
+    ]
+  },
+  {
+    "name": "Terraform",
+    "category": "devops",
+    "aliases": [
+      "terraform",
+      "tf",
+      "iac"
+    ],
+    "relatedSkills": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Ansible",
+      "Docker"
+    ],
+    "description": "Infrastructure as Code tool for building, changing, and versioning infrastructure",
+    "logo": "https://cdn.simpleicons.org/terraform",
+    "ecosystem": "DevOps",
+    "trending": true,
+    "difficulty": "advanced",
+    "roles": [
+      "DevOps Engineer",
+      "Cloud Architect",
+      "Platform Engineer"
+    ]
+  },
+  {
+    "name": "React Native",
+    "category": "mobile",
+    "aliases": [
+      "react-native",
+      "reactnative",
+      "rn"
+    ],
+    "relatedSkills": [
+      "React.js",
+      "JavaScript",
+      "TypeScript",
+      "Expo",
+      "iOS",
+      "Android"
+    ],
+    "description": "Framework for building native mobile apps using React and JavaScript",
+    "logo": "https://cdn.simpleicons.org/react",
+    "ecosystem": "JavaScript",
+    "parentSkill": "React.js",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Mobile Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Flutter",
+    "category": "mobile",
+    "aliases": [
+      "flutter"
+    ],
+    "relatedSkills": [
+      "Dart",
+      "iOS",
+      "Android",
+      "Firebase",
+      "React Native"
+    ],
+    "description": "Google's UI toolkit for building natively compiled apps for mobile, web, and desktop",
+    "logo": "https://cdn.simpleicons.org/flutter",
+    "ecosystem": "Google",
+    "parentSkill": "Dart",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Mobile Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "TensorFlow",
+    "category": "ai-ml",
+    "aliases": [
+      "tensorflow",
+      "tf-ml"
+    ],
+    "relatedSkills": [
+      "Python",
+      "PyTorch",
+      "Keras",
+      "NumPy",
+      "Scikit-learn"
+    ],
+    "description": "Open-source machine learning framework developed by Google Brain",
+    "logo": "https://cdn.simpleicons.org/tensorflow",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": true,
+    "difficulty": "advanced",
+    "roles": [
+      "ML Engineer",
+      "Data Scientist",
+      "AI Researcher"
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "category": "ai-ml",
+    "aliases": [
+      "pytorch",
+      "torch"
+    ],
+    "relatedSkills": [
+      "Python",
+      "TensorFlow",
+      "NumPy",
+      "CUDA",
+      "Scikit-learn"
+    ],
+    "description": "Open-source machine learning library based on the Torch library",
+    "logo": "https://cdn.simpleicons.org/pytorch",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": true,
+    "difficulty": "advanced",
+    "roles": [
+      "ML Engineer",
+      "Data Scientist",
+      "AI Researcher"
+    ]
+  },
+  {
+    "name": "Rust",
+    "category": "language",
+    "aliases": [
+      "rust",
+      "rustlang"
+    ],
+    "relatedSkills": [
+      "C++",
+      "Go",
+      "WebAssembly",
+      "Systems Programming"
+    ],
+    "description": "Systems programming language focused on safety, speed, and concurrency",
+    "logo": "https://cdn.simpleicons.org/rust",
+    "ecosystem": "Systems",
+    "trending": true,
+    "difficulty": "advanced",
+    "roles": [
+      "Systems Developer",
+      "Backend Developer",
+      "Embedded Developer"
+    ]
+  },
+  {
+    "name": "Go",
+    "category": "language",
+    "aliases": [
+      "golang",
+      "go"
+    ],
+    "relatedSkills": [
+      "Docker",
+      "Kubernetes",
+      "gRPC",
+      "Microservices",
+      "REST API"
+    ],
+    "description": "Statically typed, compiled language designed at Google for simplicity and efficiency",
+    "logo": "https://cdn.simpleicons.org/go",
+    "ecosystem": "Google",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "DevOps Engineer",
+      "Platform Engineer"
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "category": "language",
+    "aliases": [
+      "kotlin",
+      "kt"
+    ],
+    "relatedSkills": [
+      "Java",
+      "Android",
+      "Spring Boot",
+      "Gradle"
+    ],
+    "description": "Modern programming language that is concise, safe, and fully interoperable with Java",
+    "logo": "https://cdn.simpleicons.org/kotlin",
+    "ecosystem": "Java",
+    "parentSkill": "Java",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Android Developer",
+      "Backend Developer"
+    ]
+  },
+  {
+    "name": "Swift",
+    "category": "language",
+    "aliases": [
+      "swift",
+      "swiftui"
+    ],
+    "relatedSkills": [
+      "iOS",
+      "Xcode",
+      "Objective-C",
+      "UIKit",
+      "SwiftUI"
+    ],
+    "description": "Powerful and intuitive programming language for iOS, macOS, and beyond",
+    "logo": "https://cdn.simpleicons.org/swift",
+    "ecosystem": "Apple",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "iOS Developer",
+      "Mobile Developer"
+    ]
+  },
+  {
+    "name": "CSS",
+    "category": "frontend",
+    "aliases": [
+      "css",
+      "css3",
+      "cascading style sheets"
+    ],
+    "relatedSkills": [
+      "HTML",
+      "JavaScript",
+      "Sass",
+      "Tailwind CSS",
+      "Bootstrap"
+    ],
+    "description": "Style sheet language used for describing the presentation of HTML documents",
+    "logo": "https://cdn.simpleicons.org/css3",
+    "ecosystem": "Web",
+    "childSkills": [
+      "Sass",
+      "Tailwind CSS",
+      "Bootstrap"
+    ],
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Frontend Developer",
+      "UI Developer",
+      "Web Developer"
+    ]
+  },
+  {
+    "name": "HTML",
+    "category": "frontend",
+    "aliases": [
+      "html",
+      "html5"
+    ],
+    "relatedSkills": [
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Vue.js",
+      "Angular"
+    ],
+    "description": "Standard markup language for documents designed to be displayed in a web browser",
+    "logo": "https://cdn.simpleicons.org/html5",
+    "ecosystem": "Web",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Frontend Developer",
+      "Web Developer"
+    ]
+  },
+  {
+    "name": "Tailwind CSS",
+    "category": "frontend",
+    "aliases": [
+      "tailwind",
+      "tailwindcss"
+    ],
+    "relatedSkills": [
+      "CSS",
+      "React.js",
+      "Next.js",
+      "Vue.js",
+      "HTML"
+    ],
+    "description": "Utility-first CSS framework for rapidly building custom user interfaces",
+    "logo": "https://cdn.simpleicons.org/tailwindcss",
+    "ecosystem": "Web",
+    "parentSkill": "CSS",
+    "trending": true,
+    "difficulty": "beginner",
+    "roles": [
+      "Frontend Developer",
+      "UI Developer"
+    ]
+  },
+  {
+    "name": "Redux",
+    "category": "frontend",
+    "aliases": [
+      "redux",
+      "react-redux",
+      "redux-toolkit"
+    ],
+    "relatedSkills": [
+      "React.js",
+      "JavaScript",
+      "TypeScript",
+      "Next.js"
+    ],
+    "description": "Predictable state container for JavaScript applications",
+    "logo": "https://cdn.simpleicons.org/redux",
+    "ecosystem": "JavaScript",
+    "parentSkill": "React.js",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Frontend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Nginx",
+    "category": "devops",
+    "aliases": [
+      "nginx"
+    ],
+    "relatedSkills": [
+      "Linux",
+      "Docker",
+      "Node.js",
+      "Load Balancing",
+      "Reverse Proxy"
+    ],
+    "description": "High-performance HTTP server and reverse proxy, also an IMAP/POP3 proxy server",
+    "logo": "https://cdn.simpleicons.org/nginx",
+    "ecosystem": "DevOps",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "DevOps Engineer",
+      "SRE",
+      "Backend Developer"
+    ]
+  },
+  {
+    "name": "Elasticsearch",
+    "category": "data",
+    "aliases": [
+      "elasticsearch",
+      "elastic",
+      "es"
+    ],
+    "relatedSkills": [
+      "Kibana",
+      "Logstash",
+      "Python",
+      "Node.js",
+      "REST API"
+    ],
+    "description": "Distributed search and analytics engine for all types of data",
+    "logo": "https://cdn.simpleicons.org/elasticsearch",
+    "ecosystem": "Elastic",
+    "trending": false,
+    "difficulty": "advanced",
+    "roles": [
+      "Backend Developer",
+      "Data Engineer",
+      "DevOps Engineer"
+    ]
+  },
+  {
+    "name": "NestJS",
+    "category": "backend",
+    "aliases": [
+      "nestjs",
+      "nest"
+    ],
+    "relatedSkills": [
+      "Node.js",
+      "TypeScript",
+      "Express.js",
+      "GraphQL",
+      "PostgreSQL"
+    ],
+    "description": "Progressive Node.js framework for building efficient and scalable server-side apps",
+    "logo": "https://cdn.simpleicons.org/nestjs",
+    "ecosystem": "JavaScript",
+    "parentSkill": "Node.js",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "MySQL",
+    "category": "database",
+    "aliases": [
+      "mysql",
+      "mariadb"
+    ],
+    "relatedSkills": [
+      "SQL",
+      "PostgreSQL",
+      "PHP",
+      "Node.js",
+      "Java"
+    ],
+    "description": "World's most popular open-source relational database management system",
+    "logo": "https://cdn.simpleicons.org/mysql",
+    "ecosystem": "Database",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Backend Developer",
+      "Database Administrator"
+    ]
+  },
+  {
+    "name": "C++",
+    "category": "language",
+    "aliases": [
+      "cpp",
+      "c++",
+      "cplusplus"
+    ],
+    "relatedSkills": [
+      "C",
+      "Rust",
+      "Systems Programming",
+      "Game Development"
+    ],
+    "description": "General-purpose programming language with high performance and low-level memory manipulation",
+    "logo": "https://cdn.simpleicons.org/cplusplus",
+    "ecosystem": "Systems",
+    "trending": false,
+    "difficulty": "advanced",
+    "roles": [
+      "Systems Developer",
+      "Game Developer",
+      "Embedded Developer"
+    ]
+  },
+  {
+    "name": "PHP",
+    "category": "language",
+    "aliases": [
+      "php"
+    ],
+    "relatedSkills": [
+      "Laravel",
+      "MySQL",
+      "WordPress",
+      "Composer",
+      "Apache"
+    ],
+    "description": "Popular general-purpose scripting language especially suited to web development",
+    "logo": "https://cdn.simpleicons.org/php",
+    "ecosystem": "PHP",
+    "childSkills": [
+      "Laravel",
+      "WordPress"
+    ],
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "WordPress Developer"
+    ]
+  },
+  {
+    "name": "Laravel",
+    "category": "backend",
+    "aliases": [
+      "laravel"
+    ],
+    "relatedSkills": [
+      "PHP",
+      "MySQL",
+      "Redis",
+      "Vue.js",
+      "Composer"
+    ],
+    "description": "PHP web application framework with elegant syntax for web artisans",
+    "logo": "https://cdn.simpleicons.org/laravel",
+    "ecosystem": "PHP",
+    "parentSkill": "PHP",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Sass",
+    "category": "frontend",
+    "aliases": [
+      "sass",
+      "scss"
+    ],
+    "relatedSkills": [
+      "CSS",
+      "HTML",
+      "React.js",
+      "Vue.js",
+      "Bootstrap"
+    ],
+    "description": "CSS preprocessor that adds power and elegance to basic CSS",
+    "logo": "https://cdn.simpleicons.org/sass",
+    "ecosystem": "Web",
+    "parentSkill": "CSS",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Frontend Developer",
+      "UI Developer"
+    ]
+  },
+  {
+    "name": "Firebase",
+    "category": "cloud",
+    "aliases": [
+      "firebase"
+    ],
+    "relatedSkills": [
+      "React.js",
+      "Flutter",
+      "Node.js",
+      "GCP",
+      "Android"
+    ],
+    "description": "Google's platform for building mobile and web applications with backend services",
+    "logo": "https://cdn.simpleicons.org/firebase",
+    "ecosystem": "Google",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Full Stack Developer",
+      "Mobile Developer"
+    ]
+  },
+  {
+    "name": "Figma",
+    "category": "design",
+    "aliases": [
+      "figma"
+    ],
+    "relatedSkills": [
+      "UI/UX Design",
+      "CSS",
+      "Adobe XD",
+      "Sketch"
+    ],
+    "description": "Collaborative interface design tool for building meaningful products",
+    "logo": "https://cdn.simpleicons.org/figma",
+    "ecosystem": "Design",
+    "trending": true,
+    "difficulty": "beginner",
+    "roles": [
+      "UI/UX Designer",
+      "Frontend Developer",
+      "Product Designer"
+    ]
+  },
+  {
+    "name": "Jenkins",
+    "category": "devops",
+    "aliases": [
+      "jenkins"
+    ],
+    "relatedSkills": [
+      "CI/CD",
+      "Docker",
+      "Git",
+      "Linux",
+      "GitHub Actions"
+    ],
+    "description": "Open-source automation server for building, deploying, and automating projects",
+    "logo": "https://cdn.simpleicons.org/jenkins",
+    "ecosystem": "DevOps",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "DevOps Engineer",
+      "SRE"
+    ]
+  },
+  {
+    "name": "GitHub Actions",
+    "category": "devops",
+    "aliases": [
+      "github-actions",
+      "gha"
+    ],
+    "relatedSkills": [
+      "GitHub",
+      "CI/CD",
+      "Docker",
+      "Git",
+      "YAML"
+    ],
+    "description": "CI/CD platform integrated into GitHub for automating build, test, and deployment workflows",
+    "logo": "https://cdn.simpleicons.org/githubactions",
+    "ecosystem": "Tools",
+    "parentSkill": "GitHub",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "DevOps Engineer",
+      "Software Developer"
+    ]
+  },
+  {
+    "name": "Prisma",
+    "category": "backend",
+    "aliases": [
+      "prisma",
+      "prisma-orm"
+    ],
+    "relatedSkills": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "MySQL",
+      "GraphQL"
+    ],
+    "description": "Next-generation ORM for Node.js and TypeScript with type-safe database access",
+    "logo": "https://cdn.simpleicons.org/prisma",
+    "ecosystem": "JavaScript",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Backend Developer",
+      "Full Stack Developer"
+    ]
+  },
+  {
+    "name": "Power BI",
+    "category": "data",
+    "aliases": [
+      "powerbi",
+      "power-bi",
+      "pbi",
+      "microsoft power bi"
+    ],
+    "relatedSkills": [
+      "Excel",
+      "SQL",
+      "Tableau",
+      "Azure",
+      "Python",
+      "DAX"
+    ],
+    "description": "Business analytics service by Microsoft for interactive visualizations and business intelligence",
+    "logo": "https://cdn.simpleicons.org/powerbi",
+    "ecosystem": "Microsoft",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Analyst",
+      "Business Analyst",
+      "BI Developer",
+      "Data Engineer"
+    ]
+  },
+  {
+    "name": "Tableau",
+    "category": "data",
+    "aliases": [
+      "tableau",
+      "tableau-desktop",
+      "tableau-server"
+    ],
+    "relatedSkills": [
+      "Power BI",
+      "SQL",
+      "Excel",
+      "Python",
+      "R"
+    ],
+    "description": "Visual analytics platform transforming the way data is used to solve problems",
+    "logo": "https://cdn.simpleicons.org/tableau",
+    "ecosystem": "Data",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Analyst",
+      "Business Analyst",
+      "BI Developer"
+    ]
+  },
+  {
+    "name": "Excel",
+    "category": "data",
+    "aliases": [
+      "excel",
+      "microsoft excel",
+      "ms-excel",
+      "xlsx"
+    ],
+    "relatedSkills": [
+      "Power BI",
+      "SQL",
+      "VBA",
+      "Tableau",
+      "Python"
+    ],
+    "description": "Spreadsheet application by Microsoft for data analysis, calculations, and visualization",
+    "logo": "https://cdn.simpleicons.org/microsoftexcel",
+    "ecosystem": "Microsoft",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Data Analyst",
+      "Business Analyst",
+      "Finance Analyst"
+    ]
+  },
+  {
+    "name": "Azure",
+    "category": "cloud",
+    "aliases": [
+      "azure",
+      "microsoft azure",
+      "ms-azure"
+    ],
+    "relatedSkills": [
+      "AWS",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Power BI"
+    ],
+    "description": "Microsoft's cloud computing platform for building, testing, deploying, and managing applications",
+    "logo": "https://cdn.simpleicons.org/microsoftazure",
+    "ecosystem": "Microsoft",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Cloud Architect",
+      "DevOps Engineer",
+      "Backend Developer",
+      "Data Engineer"
+    ]
+  },
+  {
+    "name": "GCP",
+    "category": "cloud",
+    "aliases": [
+      "gcp",
+      "google cloud",
+      "google cloud platform"
+    ],
+    "relatedSkills": [
+      "AWS",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "BigQuery"
+    ],
+    "description": "Google's suite of cloud computing services for computing, storage, and machine learning",
+    "logo": "https://cdn.simpleicons.org/googlecloud",
+    "ecosystem": "Google",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Cloud Architect",
+      "DevOps Engineer",
+      "ML Engineer",
+      "Data Engineer"
+    ]
+  },
+  {
+    "name": "SQL",
+    "category": "database",
+    "aliases": [
+      "sql",
+      "structured query language",
+      "t-sql",
+      "pl-sql"
+    ],
+    "relatedSkills": [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Power BI",
+      "Excel",
+      "Python"
+    ],
+    "description": "Standard language for managing and manipulating relational databases",
+    "logo": "https://cdn.simpleicons.org/sqlite",
+    "ecosystem": "Database",
+    "trending": false,
+    "difficulty": "beginner",
+    "roles": [
+      "Backend Developer",
+      "Data Analyst",
+      "Data Engineer",
+      "Database Administrator"
+    ]
+  },
+  {
+    "name": "R",
+    "category": "language",
+    "aliases": [
+      "r",
+      "r-lang",
+      "rlang",
+      "r-programming"
+    ],
+    "relatedSkills": [
+      "Python",
+      "Tableau",
+      "Power BI",
+      "SQL",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "description": "Programming language and environment for statistical computing and graphics",
+    "logo": "https://cdn.simpleicons.org/r",
+    "ecosystem": "Data",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Scientist",
+      "Statistician",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "name": "Pandas",
+    "category": "data",
+    "aliases": [
+      "pandas",
+      "pd"
+    ],
+    "relatedSkills": [
+      "Python",
+      "NumPy",
+      "Scikit-learn",
+      "Jupyter",
+      "Matplotlib"
+    ],
+    "description": "Fast, powerful, and flexible data analysis and manipulation library for Python",
+    "logo": "https://cdn.simpleicons.org/pandas",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Scientist",
+      "Data Analyst",
+      "ML Engineer"
+    ]
+  },
+  {
+    "name": "NumPy",
+    "category": "data",
+    "aliases": [
+      "numpy",
+      "np"
+    ],
+    "relatedSkills": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "description": "Fundamental package for scientific computing and numerical operations in Python",
+    "logo": "https://cdn.simpleicons.org/numpy",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": false,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Scientist",
+      "ML Engineer",
+      "AI Researcher"
+    ]
+  },
+  {
+    "name": "Scikit-learn",
+    "category": "ai-ml",
+    "aliases": [
+      "scikit-learn",
+      "sklearn",
+      "scikit"
+    ],
+    "relatedSkills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "description": "Machine learning library for Python featuring classification, regression, and clustering algorithms",
+    "logo": "https://cdn.simpleicons.org/scikitlearn",
+    "ecosystem": "Python",
+    "parentSkill": "Python",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Scientist",
+      "ML Engineer",
+      "AI Researcher"
+    ]
+  },
+  {
+    "name": "Apache Spark",
+    "category": "data",
+    "aliases": [
+      "spark",
+      "pyspark",
+      "apache-spark"
+    ],
+    "relatedSkills": [
+      "Python",
+      "Hadoop",
+      "SQL",
+      "Scala",
+      "Kafka",
+      "Databricks"
+    ],
+    "description": "Unified analytics engine for large-scale data processing and machine learning",
+    "logo": "https://cdn.simpleicons.org/apachespark",
+    "ecosystem": "Data",
+    "trending": true,
+    "difficulty": "advanced",
+    "roles": [
+      "Data Engineer",
+      "Data Scientist",
+      "Big Data Engineer"
+    ]
+  },
+  {
+    "name": "Snowflake",
+    "category": "database",
+    "aliases": [
+      "snowflake",
+      "snowflake-db"
+    ],
+    "relatedSkills": [
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "AWS",
+      "Azure",
+      "Python"
+    ],
+    "description": "Cloud-based data warehousing platform for storing and analyzing data at scale",
+    "logo": "https://cdn.simpleicons.org/snowflake",
+    "ecosystem": "Data",
+    "trending": true,
+    "difficulty": "intermediate",
+    "roles": [
+      "Data Engineer",
+      "Data Analyst",
+      "BI Developer",
+      "Cloud Architect"
+    ]
+  },
+  {
+    "name": "shift",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "frontend framework",
+    "category": "other",
+    "aliases": [
+      "alias1",
+      "alias2"
+    ],
+    "relatedSkills": [
+      "tech1",
+      "tech2"
+    ],
+    "description": "Frontend framework is a set of software components and tools that developers use to create web applications. It includes libraries, components, and patterns that help in building scalable, robust, and user-friendly websites. The aliases for common frontend frameworks are 'tech1' and 'tech2', while related technologies include 'tech1' and 'tech2'. This JSON format provides concise details about the common alias and related technologies of a frontend framework.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "CI/CD",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "backend developer",
+    "category": "other",
+    "aliases": [
+      "js",
+      "ecmascript"
+    ],
+    "relatedSkills": [
+      "React",
+      "TypeScript"
+    ],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "ddgojsldgkjdkj",
+    "category": "other",
+    "aliases": [
+      "js",
+      "ecmascript"
+    ],
+    "relatedSkills": [
+      "React",
+      "TypeScript"
+    ],
+    "description": "The basics of JavaScript, including syntax and basic functions.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "jhbjbjb",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "sap",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "SAP ERP",
+    "category": "other",
+    "aliases": [
+      "JavaScript",
+      "ECMAScript"
+    ],
+    "relatedSkills": [],
+    "description": "JavaScript library commonly used for building web applications.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "Svele",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "bosda",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "TanStack Query",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "Chakra UI",
+    "category": "other",
+    "aliases": [],
+    "relatedSkills": [],
+    "description": "",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "fast api",
+    "category": "other",
+    "aliases": [
+      "FastAPI Framework",
+      "Python FastAPI"
+    ],
+    "relatedSkills": [
+      "Python",
+      "API",
+      "Starlette",
+      "Uvicorn",
+      "Pydantic"
+    ],
+    "description": "A modern, fast (high-performance), web framework for building APIs with Python 3.7+ based on standard Python type hints.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "data migration",
+    "category": "other",
+    "aliases": [
+      "data transfer",
+      "data integration",
+      "data synchronization",
+      "data replication",
+      "ETL"
+    ],
+    "relatedSkills": [
+      "database management",
+      "cloud computing",
+      "data warehousing",
+      "big data",
+      "data governance",
+      "API integration",
+      "data quality"
+    ],
+    "description": "Data migration is the process of transferring data between storage types, formats, or computer systems, ensuring data integrity and minimizing disruption to business operations.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "data science",
+    "category": "other",
+    "aliases": [
+      "machine learning",
+      "data analysis",
+      "business intelligence",
+      "predictive analytics",
+      "statistical modeling"
+    ],
+    "relatedSkills": [
+      "python",
+      "r",
+      "sql",
+      "tableau",
+      "power bi",
+      "tensorflow",
+      "scikit-learn",
+      "pandas"
+    ],
+    "description": "Data science is a field that uses scientific methods, processes, and systems to extract knowledge and insights from structured and unstructured data.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "web3.js",
+    "category": "other",
+    "aliases": [
+      "Ethereum.js",
+      "Web3.js library",
+      "Web3.js API"
+    ],
+    "relatedSkills": [
+      "Ethereum",
+      "Solidity",
+      "Smart Contracts",
+      "Blockchain",
+      "JavaScript"
+    ],
+    "description": "A JavaScript library for interacting with the Ethereum blockchain.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "s3",
+    "category": "other",
+    "aliases": [
+      "Amazon S3",
+      "Simple Storage Service"
+    ],
+    "relatedSkills": [
+      "AWS",
+      "Cloud Storage",
+      "Object Storage",
+      "IAM",
+      "CloudFormation"
+    ],
+    "description": "Amazon S3 is a cloud-based object storage service provided by Amazon Web Services.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "JWT",
+    "category": "other",
+    "aliases": [
+      "JSON Web Token",
+      "JWS",
+      "RFC 7519"
+    ],
+    "relatedSkills": [
+      "OAuth",
+      "OpenID Connect",
+      "HTTPS",
+      "TLS",
+      "JSON"
+    ],
+    "description": "JSON Web Token is a compact, URL-safe means of representing claims to be transferred between two parties.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "EC2",
+    "category": "other",
+    "aliases": [
+      "Elastic Compute Cloud",
+      "Amazon EC2"
+    ],
+    "relatedSkills": [
+      "AWS",
+      "S3",
+      "VPC",
+      "IAM",
+      "RDS"
+    ],
+    "description": "A web service that provides secure, resizable compute capacity in the cloud.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "data modelling",
+    "category": "other",
+    "aliases": [
+      "entity relationship modelling",
+      "database modelling",
+      "data architecture"
+    ],
+    "relatedSkills": [
+      "database design",
+      "entity framework",
+      "data warehousing",
+      "business intelligence",
+      "data governance"
+    ],
+    "description": "Data modelling is the process of creating a conceptual representation of data to communicate business requirements and to specify the structure of a database.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "aggregation",
+    "category": "other",
+    "aliases": [
+      "grouping",
+      "collection",
+      "accumulation",
+      "summation",
+      "combination"
+    ],
+    "relatedSkills": [
+      "SQL",
+      "NoSQL",
+      "Data Mining",
+      "Data Warehousing",
+      "OLAP",
+      "Statistics",
+      "Data Analysis",
+      "Business Intelligence"
+    ],
+    "description": "The process of gathering and combining data from multiple sources to produce a summary or total.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "aggr",
+    "category": "other",
+    "aliases": [
+      "aggregate",
+      "agg"
+    ],
+    "relatedSkills": [
+      "sum",
+      "avg",
+      "max",
+      "min",
+      "count"
+    ],
+    "description": "Aggregate functions combine multiple values into a single value.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "jupiter",
+    "category": "other",
+    "aliases": [
+      "Jovian"
+    ],
+    "relatedSkills": [
+      "gas giant",
+      "solar system",
+      "astronomy",
+      "planet"
+    ],
+    "description": "Jupiter is the fifth planet from the Sun and the largest in the Solar System.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "jupiter python",
+    "category": "other",
+    "aliases": [
+      "jupyter python",
+      "python jupiter"
+    ],
+    "relatedSkills": [
+      "jupyter notebook",
+      "python scripting",
+      "data science",
+      "machine learning",
+      "numpy",
+      "pandas"
+    ],
+    "description": "Jupiter Python refers to the use of the Python programming language within the Jupyter Notebook environment, a web-based interactive computing platform for data science and scientific computing.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "rest apis",
+    "category": "other",
+    "aliases": [
+      "RESTful APIs",
+      "RESTful Web Services",
+      "REST APIs"
+    ],
+    "relatedSkills": [
+      "API Design",
+      "Web Development",
+      "Microservices",
+      "HTTP"
+    ],
+    "description": "REST (Representational State of Resource) APIs are an architectural style for designing networked applications, emphasizing simplicity, flexibility, and scalability.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "jetpack",
+    "category": "other",
+    "aliases": [
+      "Jetpack Compose",
+      "Android Jetpack"
+    ],
+    "relatedSkills": [
+      "Android",
+      "Kotlin",
+      "Java",
+      "Mobile App Development"
+    ],
+    "description": "A set of libraries and tools provided by Google for Android app development, aiming to simplify the development process and provide a more consistent user experience.",
+    "logo": "",
+    "isDiscovered": true
+  },
+  {
+    "name": "itsm",
+    "category": "other",
+    "aliases": [
+      "IT Service Management",
+      "ITSM"
+    ],
+    "relatedSkills": [
+      "ITIL",
+      "ServiceNow",
+      "BMC Helix"
+    ],
+    "description": "IT Service Management (ITSM) is a set of policies, processes, and procedures to manage the delivery of IT services to customers.",
+    "logo": "",
+    "isDiscovered": true
+  }
+]
